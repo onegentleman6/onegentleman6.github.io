@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Sitemap: https://onegentleman6.github.io/sitemap.xml
 Sitemap: https://onegentleman6.github.io/kinopronas/sitemap.xml
